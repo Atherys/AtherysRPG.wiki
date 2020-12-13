@@ -143,16 +143,26 @@ skill-message-distance=25.0
 
 # attributes.conf
 
+This configuration represents the attributes that players will use.
+
 ```python
 attribute-types=[
     {
+        # Color of the attribute. Consult with https://jd.spongepowered.org/7.3.0/org/spongepowered/api/text/format/TextColors.html for possible values
         color=RED
+        # Default value for this attribute, if not other value could be found
         default-value=1.0
+        # Description of this attribute
         description=""
+        # Whether this attribute is hidden. If so, it will not be upgradable, as the player will be unable to see the buttons for upgrading it.
         hidden=false
+        # The id of this attribute. All attribute ids must be unique, and it is recommended they have a prefix such as "atherys:" in this case
         id="atherys:strength"
+        # The name of the attribute
         name=Strength
+        # The short name of this attribute. This is used in Expressions ( refer to article )
         short-name=str
+        # Whether the player can purchase additional points for themselves in this attribute.
         upgradable=true
     },
     {
