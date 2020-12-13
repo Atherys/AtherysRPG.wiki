@@ -5,6 +5,7 @@
   * Economy
   * AtherysParties
 * Damage
+  * Expressions
 * Attributes
   * Configuring Attributes
 * Items
