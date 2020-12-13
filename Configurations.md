@@ -4,7 +4,7 @@ The AtherysRPG plugin provides several configurations which can be used to tweak
 
 This is the main AtherysRPG configuration file, and is responsible for tweaking the overall experience.
 
-```conf
+```python
 # The maximum amount of any one attribute a player can have
 attribute-max=99.0
 
