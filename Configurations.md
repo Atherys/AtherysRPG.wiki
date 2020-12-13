@@ -150,18 +150,25 @@ attribute-types=[
     {
         # Color of the attribute. Consult with https://jd.spongepowered.org/7.3.0/org/spongepowered/api/text/format/TextColors.html for possible values
         color=RED
+
         # Default value for this attribute, if not other value could be found
         default-value=1.0
+
         # Description of this attribute
         description=""
+
         # Whether this attribute is hidden. If so, it will not be upgradable, as the player will be unable to see the buttons for upgrading it.
         hidden=false
+
         # The id of this attribute. All attribute ids must be unique, and it is recommended they have a prefix such as "atherys:" in this case
         id="atherys:strength"
+
         # The name of the attribute
         name=Strength
+
         # The short name of this attribute. This is used in Expressions ( refer to article )
         short-name=str
+
         # Whether the player can purchase additional points for themselves in this attribute.
         upgradable=true
     },
@@ -250,34 +257,53 @@ attribute-types=[
 
 # monsters.conf
 
+This configuration defines properties for entities with the given names. Note that any entity in-game which is named per this configuration will have these properties.
+
 ```python
 mobs {
+    # The name of the entity
     "Initiate" {
+
+        # The health limit expression. Same as the health-limit-expression in config.conf, but used for this mob specifically
         health-limit-expression="120.0"
+
+        # Expression for how the damage dealt by this mob is calculated. Refer to Expressions article
         damage-expression="25.0*(100/(100+TARGET_MAGICRES))"
+
+        # The attributes this mob will have by default. Any items with attributes on them will count towards the attributes of the entity, added on top of these values
         default-attributes {
             "atherys:base_damage"=0.0,
             "atherys:physical_resistance"=10.0,
             "atherys:magical_resistance"=10.0,
         }
-        item-drop-limit = 1
+        
+        # Loot table for this mob. The chance for each item in this list to drop is evaluated separately from the others
         loot=[
             {
+                # Percentage drop chance value ranging from 0% ( 0.0 ) to 100% ( 1.0 )
                 drop-rate = 0.05
+
+                # This node drop an item
                 item = {
+                    # The item group from which to select a random item to drop. See the Items article and the items.conf for more information
                     item-group = "tier-1"
+                    
+                    # Amount of this item to drop. If this node drops a group of items, the randomly selected item will be dropped this many times.
                     quantity = 1
                 }
             },
             {
                 drop-rate = 0.01
                 item = {
-                    item-group = "tier-2"
+                    # it is also possible to provide a list of item ids, as defined in the items.conf file. A random one of these will be selected for dropping.
+                    item-id = ["osage-staff-1", "osage-staff-2"]
                     quantity = 1
                 }
             },
             {
                 drop-rate = 1.0
+                
+                # this node drops experience, defined with a minimum and maximum amount. A random value between these will be awarded.
                 experience = {
                     minimum = 5
                     maximum = 7
@@ -285,12 +311,19 @@ mobs {
             },
             {
                 drop-rate = 1.0
+                # this node drops currency, which only works if there is an Economy plugin present.
+                # The currency awarded is the id of the currency defined in the economy plugin
+                # a random amount of this currency between the defined minimum and maximum will be awarded
                 currency = {
+                    currency = "atherys:sickles"
                     minimum = 2
                     maximum = 4
                 }
             }
         ]
+        
+        # if this mob has the possibility to drop multiple item nodes, this will limit the amount. However, if there is a single item node with a quantity higher than 1, that will still drop that quantity of items.
+        item-drop-limit = 1
     }
 }
 ```
