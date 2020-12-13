@@ -2,14 +2,14 @@
 * [Configurations](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Configurations)
 * [Commands & Permissions](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Commands-&-Permissions)
 * Integrations
-  * Economy ( TODO: Document )
-  * AtherysParties ( TODO: Document )
+  * Economy
+  * AtherysParties
 * [Damage](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Damage)
-  * Expressions ( TODO: Document )
+  * Expressions
 * [Attributes](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Attributes)
 * [Items](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Items)
 * [Mobs](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Mobs)
 * [Skills](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Skills)
-  * The Skill Graph ( TODO: Document )
-  * Configuring Skills ( TODO: Document )
-* Lootables ( TODO: Implement, Document )
+  * The Skill Graph
+  * Configuring Skills
+* Lootables
