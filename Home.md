@@ -6,11 +6,11 @@ In order for someone to make full use of this plugin, they should really conside
 
 Each of the different cornerstones of the RPG plugin is explained in the below articles:
 
-* Damage
-* Attributes
-* Items
-* Mobs
-* Skills
+* [Damage](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Damage)
+* [Attributes](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Attributes)
+* [Items](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Items)
+* [Mobs](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Mobs)
+* [Skills](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Skills)
 
 ## General Overview
 
