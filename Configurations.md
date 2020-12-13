@@ -140,3 +140,182 @@ resource-regen-calculation="1.33 * SOURCE_INT"
 # When casting a skill, this radius defined how far away another player must be before they stop seeing the skill casting messages
 skill-message-distance=25.0
 ```
+
+# attributes.conf
+
+```python
+attribute-types=[
+    {
+        color=RED
+        default-value=1.0
+        description=""
+        hidden=false
+        id="atherys:strength"
+        name=Strength
+        short-name=str
+        upgradable=true
+    },
+    {
+        color=YELLOW
+        default-value=1.0
+        description=""
+        hidden=false
+        id="atherys:constitution"
+        name=Constitution
+        short-name=con
+        upgradable=true
+    },
+    {
+        color=GREEN
+        default-value=1.0
+        description=""
+        hidden=false
+        id="atherys:dexterity"
+        name=Dexterity
+        short-name=dex
+        upgradable=true
+    },
+    {
+        color=BLUE
+        default-value=1.0
+        description=""
+        hidden=false
+        id="atherys:intelligence"
+        name=Intelligence
+        short-name=int
+        upgradable=true
+    },
+    {
+        color="LIGHT_PURPLE"
+        default-value=1.0
+        description=""
+        hidden=false
+        id="atherys:wisdom"
+        name=Wisdom
+        short-name=wis
+        upgradable=true
+    },
+    {
+        color=AQUA
+        default-value=1.0
+        description=""
+        hidden=false
+        id="atherys:magical_resistance"
+        name="Magical Resistance"
+        short-name=magicres
+        upgradable=false
+    },
+    {
+        color=GOLD
+        default-value=1.0
+        description=""
+        hidden=false
+        id="atherys:physical_resistance"
+        name="Physical Resistance"
+        short-name=physres
+        upgradable=false
+    },
+    {
+        color="DARK_AQUA"
+        default-value=1.0
+        description=""
+        hidden=true
+        id="atherys:base_armor"
+        name="Base Armor"
+        short-name=armor
+        upgradable=false
+    },
+    {
+        color="DARK_RED"
+        default-value=1.0
+        description=""
+        hidden=true
+        id="atherys:base_damage"
+        name="Base Damage"
+        short-name=dmg
+        upgradable=false
+    }
+]
+```
+
+# monsters.conf
+
+```python
+mobs {
+    "Initiate" {
+        health-limit-expression="120.0"
+        damage-expression="25.0*(100/(100+TARGET_MAGICRES))"
+        default-attributes {
+            "atherys:base_damage"=0.0,
+            "atherys:physical_resistance"=10.0,
+            "atherys:magical_resistance"=10.0,
+        }
+        item-drop-limit = 1
+        loot=[
+            {
+                drop-rate = 0.05
+                item = {
+                    item-group = "tier-1"
+                    quantity = 1
+                }
+            },
+            {
+                drop-rate = 0.01
+                item = {
+                    item-group = "tier-2"
+                    quantity = 1
+                }
+            },
+            {
+                drop-rate = 1.0
+                experience = {
+                    minimum = 5
+                    maximum = 7
+                }
+            },
+            {
+                drop-rate = 1.0
+                currency = {
+                    minimum = 2
+                    maximum = 4
+                }
+            }
+        ]
+    }
+}
+```
+
+# items.conf
+
+```python
+items=[
+      {
+         "id": "osage-staff-1",
+         "name": "&6Osage Staff",
+         "type": "iron_hoe",
+         "lore": [
+            "&7Staff (Main Hand)",
+            "",
+            "&c▶ Physical Damage&7: 10.5",
+			"&b3.0 &7Attack Speed",
+            "",
+            "&a+5 &7Intelligence",
+            "&a+1 &7Wisdom",
+            "",
+            "&6Relic Item"
+         ],
+         "attributes": {
+            "atherys:intelligence": 5,
+            "atherys:wisdom": 1,
+            "atherys:base_damage": 10.5
+         },
+         "hide-flags": true,
+         "enchantments": {
+            "unbreaking": 25
+         },
+         "group": "tier-4"
+      }
+]
+```
+
+# skill-graph.json
