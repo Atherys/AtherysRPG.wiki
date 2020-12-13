@@ -1,6 +1,7 @@
 * Home
 * Configurations
 * Commands & Permissions
+* AtherysParties Integration
 * Attributes
   * Configuring Attributes
 * Items
