@@ -13,4 +13,5 @@
 * [Skills](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Skills)
   * The Skill Graph
   * Configuring Skills
+  * Writing Skills
 * Lootables
