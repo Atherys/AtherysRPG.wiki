@@ -12,7 +12,7 @@
 
 ## Skills (`/skills`)
 
-This is also supplemented by the `/skill` command from the `AtherysSkills` plugin, as described here: https://github.com/Atherys-Horizons/AtherysSkills/wiki
+This is also supplemented by the `/skill` command from the `AtherysSkills` plugin, as described here: https://github.com/Atherys-Horizons/AtherysSkills/wiki/Commands-&-Permissions
 
 |Command|Permission|Description|
 |-|-|-|
