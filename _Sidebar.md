@@ -1,4 +1,5 @@
 * Home
+* Configurations
 * Commands & Permissions
 * Attributes
   * Configuring Attributes ( Soon )
