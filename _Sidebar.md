@@ -4,6 +4,7 @@
 * Integrations
   * Economy
   * AtherysParties
+  * AtherysQuests
 * [Damage](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Damage)
   * Expressions
 * [Attributes](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Attributes)
