@@ -21,10 +21,13 @@ This is also supplemented by the `/skill` command from the `AtherysSkills` plugi
 |`/skills pick <skill>`|`atherysrpg.skills.pick`|Unlocks a new skill for the player to use, if they have the required experience to unlock it|
 |`/skills remove <skill>`|`atherysrpg.skills.remove`|Removes access to a skill and refunds the experience spent on it, if possible|
 
-## Experience
+## Experience (`/experience`, `/exp`, `/xp`)
 
 |Command|Permission|Description|
 |-|-|-|
+|`/experience`|`atherysrpg.experience.base`|Displays the player's current experience|
+|`/experience add <player> <amount>`|`atherysrpg.experience.add`|Adds an amount of experience to the specified player. Intended as an admin command.|
+|`/experience remove <player> <amount>`|`atherysrpg.experience.remove`|Removes an amount of experience from the specified player. Intended as an admin command.|
 
 ## Misc
 
