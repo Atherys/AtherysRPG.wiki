@@ -10,7 +10,9 @@
 |`/attributes remove <player> <attributeType> <amount>`|`atherysrpg.attributes.remove`|Removes an amount of an attribute type from the attributes of a player. Intended as an admin command.|
 |`/attributes enchant <attributeType> <amount>`|`atherysrpg.attributes.enchant`|Adds an amount of the specified attribute to the player's currently held item. Intended as an admin command.|
 
-## Skills
+## Skills (`/skills`)
+
+This is also supplemented by the `/skill` command from the `AtherysSkills` plugin, as described here: https://github.com/Atherys-Horizons/AtherysSkills/wiki
 
 |Command|Permission|Description|
 |-|-|-|
