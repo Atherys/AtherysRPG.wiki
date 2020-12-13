@@ -14,6 +14,10 @@
 
 |Command|Permission|Description|
 |-|-|-|
+|`/skills`|`atherysrpg.skills.base`|Displays the skills currently available to the player|
+|`/skills reset`|`atherysrpg.skills.reset`|Resets the player's skills and refunds the experience spent on them|
+|`/skills pick <skill>`|`atherysrpg.skills.pick`|Unlocks a new skill for the player to use, if they have the required experience to unlock it|
+|`/skills remove <skill>`|`atherysrpg.skills.remove`|Removes access to a skill and refunds the experience spent on it, if possible|
 
 ## Experience
 
