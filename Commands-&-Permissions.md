@@ -33,3 +33,4 @@ This is also supplemented by the `/skill` command from the `AtherysSkills` plugi
 
 |Command|Permission|Description|
 |-|-|-|
+|`/spawnitem <item-id> <player> <quantity>`|`atherysrpg.spawnitem`|Spawn and give a custom RPG item ( as defined in [items.conf](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Configurations#itemsconf) to the specified player|
