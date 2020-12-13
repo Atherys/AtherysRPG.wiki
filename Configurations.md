@@ -330,12 +330,18 @@ mobs {
 
 # items.conf
 
+This configuration defines the items available for loot tables ( see `monsters.conf` ), and general spawning through the `/spawnitem` command.
+
 ```python
 items=[
       {
+         # the id of the item. Each item must have a unique id
          "id": "osage-staff-1",
+         # name of the item, which can contain color and formatting codes
          "name": "&6Osage Staff",
-         "type": "iron_hoe",
+         # type of the item
+         "type": "minecraft:iron_hoe",
+         # The item lore, which can contain color and formatting codes. Defined as a list of strings, each new string is a new line.
          "lore": [
             "&7Staff (Main Hand)",
             "",
@@ -347,15 +353,23 @@ items=[
             "",
             "&6Relic Item"
          ],
+         
+         # Attributes this item contains. Unless described in the item lore, these will remain hidden. The plugin does not show them explicitly to the player in any other way.
          "attributes": {
             "atherys:intelligence": 5,
             "atherys:wisdom": 1,
             "atherys:base_damage": 10.5
          },
+
+         # Whether to hide the item flags
          "hide-flags": true,
+
+         # Enchantments of this item
          "enchantments": {
             "unbreaking": 25
          },
+
+         # The item's group
          "group": "tier-4"
       }
 ]
