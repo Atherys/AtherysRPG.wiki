@@ -4,6 +4,7 @@
 * Integrations
   * Economy
   * AtherysParties
+* Damage
 * Attributes
   * Configuring Attributes
 * Items
