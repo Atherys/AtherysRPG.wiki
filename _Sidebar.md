@@ -7,11 +7,8 @@
 * Damage
   * Expressions
 * Attributes
-  * Configuring Attributes
 * Items
-  * Configuring Items
 * Mobs
-  * Configuring Mobs
 * Skills
   * The Skill Graph
   * Configuring Skills
