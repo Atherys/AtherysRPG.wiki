@@ -4,12 +4,12 @@
 * Integrations
   * Economy
   * AtherysParties
-* Damage
+* [Damage](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Damage)
   * Expressions
-* Attributes
-* Items
-* Mobs
-* Skills
+* [Attributes](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Attributes)
+* [Items](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Items)
+* [Mobs](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Mobs)
+* [Skills](https://github.com/Atherys-Horizons/AtherysRPG/wiki/Skills)
   * The Skill Graph
   * Configuring Skills
 * Lootables ( Soon )
