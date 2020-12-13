@@ -2,7 +2,7 @@
 * Configurations
 * Commands & Permissions
 * Attributes
-  * Configuring Attributes ( Soon )
+  * Configuring Attributes
 * Items
   * Configuring Items
 * Mobs
