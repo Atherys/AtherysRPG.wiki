@@ -14,10 +14,10 @@ attribute-min=0.0
 # How much experience players are allowed to spend on attributes
 attribute-spending-limit=100000.0
 
-# How much is costs to add a single point of an attribute
+# How much it costs to add a single point of an attribute
 attribute-upgrade-cost=100.0
 
-# How mcuh experience palyers are allowed to spend on skills
+# How much experience players are allowed to spend on skills
 skill-spending-limit=100000.0
 
 # The maximum amount of unspent experience a player can have stored
