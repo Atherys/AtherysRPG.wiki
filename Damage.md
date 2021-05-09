@@ -1,1 +1,1 @@
-Placeholder
+All damage to players or other entities goes through AtherysRPG. This includes player attacks and skills, monsters, and even environmental damage like falling or fire.
