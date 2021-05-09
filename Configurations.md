@@ -5,10 +5,10 @@ The AtherysRPG plugin provides several configurations which can be used to tweak
 This is the main AtherysRPG configuration file, and is responsible for tweaking the overall experience.
 
 ```python
-# The maximum amount of any one attribute a player can have
+# The maximum amount of any one attribute a player can have as base
 attribute-max=99.0
 
-# The minimum amount of any one attribute a player can have
+# The minimum amount of any one attribute a player can have as base
 attribute-min=0.0
 
 # How much experience players are allowed to spend on attributes
@@ -171,6 +171,11 @@ attribute-types=[
 
         # Whether the player can purchase additional points for themselves in this attribute.
         upgradable=true
+
+        reset-on-login=
+
+        # How the attribute will get displayed on item templates. By default, attributes show up as "name: amount", where name is colored.
+        display="+%value% Strength"
     },
     {
         color=YELLOW
@@ -330,7 +335,7 @@ mobs {
 
 # items.conf
 
-This configuration defines the items available for loot tables ( see `monsters.conf` ), and general spawning through the `/spawnitem` command.
+This configuration defines the items available for loot tables ( see `monsters.conf` ), and general spawning through the `/spawnitem` command. There may be multiple item configurations, and all of them must be placed in `config/atherysrpg/items/`. The file names do not matter.
 
 ```python
 items=[
@@ -375,4 +380,86 @@ items=[
 ]
 ```
 
+# item-templates.conf
+```
+# List
+item-templates {
+  weapon=[
+	"%atherys:base_damage%",
+    "",
+    "%attributes%"
+  ]
+}
+
+categories {
+  sword="&cSword"
+}
+
+rarities {
+  common="&aCommon"
+}
+```
+
 # skill-graph.json
+
+The skill graph configuration describes both the properties of skills as well as how skills can be unlocked by players. It is highly recommended to use the online [editor](https://docs.atherys.com/plugins/AtherysRPG/) to create this configuration.
+
+```python
+  # The list of skill nodes
+  "skill-nodes": {
+    "e1de3281-bb3c-439b-b2cf-10247c6f5238": {
+      # id of the skill for this node
+      "skill-id": "sprint",
+
+      # the mana cost for this skill
+      "cost": "30",
+
+      # the cooldown in milliseconds for this skill
+      "cooldown": "10000",
+
+      # additional properties for this skill
+      "properties": {}
+    },
+    "d3192659-2e5e-4e7e-8f84-2e07c7017236": {
+      "skill-id": "fireball",
+      "cost": "20",
+      "cooldown": "4000",
+      "properties": {}
+    }
+  },
+  # The list of skill links, the path of the tree
+  "skill-links": [
+    {
+      # The child node for this link
+      "child-node": "d3192659-2e5e-4e7e-8f84-2e07c7017236",
+
+      # The parent node for this link
+      "parent-node": "root-skill",
+
+      # The type of link. Unidirectional means you can only go parent -> child, while bidirectional means you can go parent <-> child.
+      "type": "UNIDIRECTIONAL"
+    },
+    {
+      "child-node": "e1de3281-bb3c-439b-b2cf-10247c6f5238",
+      "parent-node": "root-skill",
+      "type": "UNIDIRECTIONAL"
+    },
+    {
+      "child-node": "d3192659-2e5e-4e7e-8f84-2e07c7017236",
+      "parent-node": "e1de3281-bb3c-439b-b2cf-10247c6f5238",
+      "type": "BIDIRECTIONAL"
+    }
+  ],
+
+  # A root skill is required for the graph
+  "root-skill": {
+    "skill-id": "root",
+    "cost": "0",
+    "cooldown": "0",
+    "properties": {}
+  },
+
+  # Skills that are mutually exclusive. If "fireball" and "sprint" are listed, they cannot both be unlocked by a player.
+  "unique-skills": []
+}
+```
