@@ -2,7 +2,9 @@ At their simplest, attributes are numbers that can be stored on living entities 
 
 ![](https://cdn.discordapp.com/attachments/437328443839873026/841090529520517184/unknown.png)
 
-Players can click the `[+]` on the left to increase their attributes with experience, if the given attribute is configured to be **upgradeable**. When players equip items with attributes in them, those attributes will also be reflected in the menu. 
+Players can click the `[+]` on the left to increase their attributes with experience, if the given attribute is configured to be **upgradeable**. 
+
+When players equip items with attributes in them, those attributes will also be reflected in the menu. 
 
 
 
