@@ -4,6 +4,7 @@ The AtherysRPG plugin provides several configurations which can be used to tweak
 * [Main](#configconf)
 * [Attributes](#attributesconf)
 * [Items](#itemsconf)
+* [Monsters](#monstersconf)
 * [Item Templates](#item]
 
 # config.conf
