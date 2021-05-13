@@ -280,10 +280,13 @@ items=[
       {
          # the id of the item. Each item must have a unique id
          "id": "osage-staff-1",
+
          # name of the item, which can contain color and formatting codes
          "name": "&6Osage Staff",
+
          # type of the item
          "type": "minecraft:iron_hoe",
+
          # The item lore, which can contain color and formatting codes. Defined as a list of strings, each new string is a new line.
          "lore": [
             "&7Staff (Main Hand)",
@@ -313,7 +316,16 @@ items=[
          },
 
          # The item's group
-         "group": "tier-4"
+         "group": "tier-4",
+
+         # The item's rarity; this has no functional purpose except for use in templates
+         "rarity": "uncommon",
+
+        # The item's category; this has no functional purpose except for use in templates
+        "category": "staff",
+
+        # The item template to use to generate the lore for this item--this will replace the "lore" field, so it is pointless to have both
+        "template": "weapon"
       }
 ]
 ```
@@ -323,18 +335,18 @@ items=[
 # List
 item-templates {
   weapon=[
-	"%atherys:base_damage%",
+    "%atherys:base_damage%",
     "",
     "%attributes%"
   ]
 }
 
 categories {
-  sword="&cSword"
+  staff="&cStaff"
 }
 
 rarities {
-  common="&aCommon"
+  uncommon="&aUncommon"
 }
 ```
 
