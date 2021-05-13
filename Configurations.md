@@ -321,23 +321,28 @@ items=[
          # The item's rarity; this has no functional purpose except for use in templates
          "rarity": "uncommon",
 
-        # The item's category; this has no functional purpose except for use in templates
-        "category": "staff",
+         # The item's category; this has no functional purpose except for use in templates
+         "category": "staff",
 
-        # The item template to use to generate the lore for this item--this will replace the "lore" field, so it is pointless to have both
-        "template": "weapon"
+         # The item's description; this has no functional purpose except for use in templates
+         "description": "A powerful, finely crafted staff.",
+
+         # The item template to use to generate the lore for this item--this will replace the "lore" field, so it is pointless to have both
+         "template": "weapon"
       }
 ]
 ```
 
 # item-templates.conf
-```
-# List
+```python
+# Map of item templates: available placeholders are %attribute-id-goes-here%, %attributes%, %category%, %rarity%, and %description%
 item-templates {
   weapon=[
     "%atherys:base_damage%",
     "",
     "%attributes%"
+    "",
+    "%category%"
   ]
 }
 
