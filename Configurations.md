@@ -7,6 +7,7 @@ The AtherysRPG plugin provides several configurations which can be used to tweak
 * [Monsters](#monstersconf)
 * [Item Templates](#item-templatesconf)
 * [Skill Graph](#skill-graphjson)
+* [Archetypes](#archetypesconf)
 
 # config.conf
 
@@ -417,4 +418,29 @@ The skill graph configuration describes both the properties of skills as well as
   # Skills that are mutually exclusive. If "fireball" and "sprint" are listed, they cannot both be unlocked by a player.
   "unique-skills": []
 }
+```
+
+# archetypes.conf
+The `archetypes.conf` configuration can be used to label groups of skills, which is displayed to the player.
+```python
+# The default archetype name if no others match
+default-archetype="None"
+
+archetypes=[
+  {
+    # The name that gets displayed if they have this set of skills
+    display-name="Initiate"
+   
+    # The list of skills corresponding to this archetype
+    skills=[
+      "fireball"
+    ]
+  },
+  {
+    display-name="Acolyte"
+    skills=[
+      "invocation"
+    ]
+  }
+]
 ```
