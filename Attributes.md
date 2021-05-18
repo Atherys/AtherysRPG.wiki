@@ -10,3 +10,10 @@ When players equip items with attributes in them, those attributes will also be 
 Attributes are entirely configurable in [attributes.conf](https://github.com/Atherys/AtherysRPG/wiki/Configurations#attributesconf).
 
 # Expressions
+Expressions are the major way to really change how AtherysRPG functions. Let us analyze an expression to understand how they work.
+```
+resource-limit-calculation="(SOURCE_ENERGY+(SOURCE_INT*4))*(SOURCE_ENERGYMULTI/100)"
+```
+This is an example expression for the maximum energy for a player. Whatever the result of this calculation, that is a player's maximum energy. Player attributes are accessed with `SOURCE_SHORTNAME`. An attribute's short name can be configured, and is provided merely as a convenience while writing expressions. Sometimes, an expression might include `TARGET`, which is treated the same way as `SOURCE`.
+
+A list of operations supported by expressions can be found [here](https://github.com/uklimaschewski/EvalEx#supported-operators).
