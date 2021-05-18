@@ -6,10 +6,10 @@ Players can click the `[+]` on the left to increase their attributes with experi
 
 When players equip items with attributes in them, those attributes will also be reflected in the menu. 
 
-# Configuring Attributes
+## Configuring Attributes
 Attributes are entirely configurable in [attributes.conf](https://github.com/Atherys/AtherysRPG/wiki/Configurations#attributesconf).
 
-# Expressions
+## Expressions
 Expressions are the major way to really change how AtherysRPG functions. Let us analyze an expression to understand how they work.
 ```
 resource-limit-calculation="(SOURCE_ENERGY+(SOURCE_INT*4))*(SOURCE_ENERGYMULTI/100)"
