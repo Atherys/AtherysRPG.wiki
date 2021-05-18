@@ -6,6 +6,6 @@ Players can click the `[+]` on the left to increase their attributes with experi
 
 When players equip items with attributes in them, those attributes will also be reflected in the menu. 
 
-
+# Configuring Attributes
 
 
