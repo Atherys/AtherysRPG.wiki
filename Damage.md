@@ -2,9 +2,10 @@ All damage to players or other entities goes through AtherysRPG. This includes p
 
 ## Damage Types
 The plugin includes three broad types of damage mitigation: physical, magical, and pure. Physical and magical mitigation can be configured in the main configuration, but pure damage ignores all mitigation. The expressions for mitigation are configurable, and the `INCOMING` variable is provided for use in them. Whatever value is returned is exactly how much damage the target player will receive.
-```
+```python
 magical-damage-mitigation-calculation="INCOMING - (1.33 * TARGET_INT)"
 physical-damage-mitigation-calculation="INCOMING - (1.33 * TARGET_CON)"
+```
 
 Further, you can define custom damage production types which refer to specific item types.
 
