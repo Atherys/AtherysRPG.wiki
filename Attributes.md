@@ -2,9 +2,24 @@ At their simplest, attributes are numbers that can be stored on living entities 
 
 ![](https://cdn.discordapp.com/attachments/437328443839873026/841090529520517184/unknown.png)
 
-Players can click the `[+]` on the left to increase their attributes with experience, if the given attribute is configured to be **upgradeable**. 
+Players can click the `[+]` on the left to increase their attributes with experience, if the given attribute is configured to be **upgradeable**. The player experience pool is shared between skills and attributes, and there are multiple general configuration options related to gaining attributes. 
 
-When players equip items with attributes in them, those attributes will also be reflected in the menu. 
+```python
+# The maximum amount of any one attribute a player can have as base
+attribute-max=99.0
+
+# The minimum amount of any one attribute a player can have as base
+attribute-min=0.0
+
+# How much experience players are allowed to spend on attributes
+attribute-spending-limit=100000.0
+
+# How much it costs to add a single point of an attribute
+attribute-upgrade-cost=100.0
+```
+
+Since experience is shared, there is also a `experience-spending-limit` for the combined expenditure on both skills and attributes.
+
 
 ## Configuring Attributes
 Attributes are entirely configurable in [attributes.conf](https://github.com/Atherys/AtherysRPG/wiki/Configurations#attributesconf).
